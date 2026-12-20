@@ -1,0 +1,363 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thulirr | 3D Printed Creations</title><style>
+:root{--green:#647b54;--pale:#f4f7f1;--ink:#273027}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,Arial,sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}a{color:inherit}header{position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e5e9e3}.top{max-width:1250px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:32px;font-weight:750;color:var(--green);text-decoration:none}.brand img{height:55px;max-width:170px;object-fit:contain}nav{display:flex;gap:20px}nav a{text-decoration:none;font-size:14px;font-weight:650}.hero{text-align:center;background:linear-gradient(120deg,#edf3e9,#fff);padding:75px 20px}.hero h1{font-size:clamp(34px,5vw,60px);margin:0 0 15px}.hero p{max-width:660px;margin:0 auto 25px;color:#626c60;line-height:1.6}.btn{display:inline-flex;justify-content:center;align-items:center;background:var(--green);color:#fff;text-decoration:none;border:1px solid var(--green);padding:12px 22px;border-radius:30px;font-weight:650}.btn.light{background:white;color:var(--green)}main section{max-width:1250px;margin:auto;padding:55px 22px}.title{text-align:center;font-size:34px;margin:0 0 10px}.subtitle{text-align:center;color:#697268;margin:0 0 28px}.toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-bottom:25px}#search{padding:12px 15px;border:1px solid #ccd6c9;border-radius:12px;min-width:240px;flex:1;max-width:380px}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter{background:#fff;border:1px solid #cdd8c9;border-radius:30px;padding:10px 15px}.filter.active{background:var(--green);color:white}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}.card{border:1px solid #e6eae3;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #1625160c}.card img{width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--pale);display:block}.cardbody{padding:17px}.card h3{margin:0 0 7px;font-size:18px}.card p{font-size:13px;color:#6c746b;line-height:1.5;min-height:40px}.price{font-size:19px;color:var(--green);font-weight:750;margin:15px 0}.custom{background:var(--pale);border-radius:18px;text-align:center}.custom p{max-width:660px;margin:0 auto 25px;line-height:1.6}footer{padding:28px;text-align:center;background:#f5f7f3;color:#667065}.modal{display:none;position:fixed;inset:0;z-index:20;background:#0a160ac9;align-items:center;justify-content:center;padding:14px}.modal.open{display:flex}.dialog{position:relative;background:#fff;width:min(950px,100%);max-height:95vh;overflow:auto;border-radius:17px}.close{position:absolute;right:10px;top:10px;border:0;background:white;border-radius:50%;font-size:28px;width:42px;height:42px;z-index:2}.modalgrid{display:grid;grid-template-columns:1fr 1fr}.gallery{padding:22px;background:var(--pale)}.photoarea{position:relative}.photoarea img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:12px}.arrow{position:absolute;top:50%;transform:translateY(-50%);border:0;border-radius:50%;background:#fffd;width:42px;height:42px;font-size:25px}.prev{left:8px}.next{right:8px}.thumbs{display:flex;gap:9px;overflow-x:auto;margin-top:12px}.thumb{padding:2px;border:2px solid transparent;background:white;border-radius:8px;flex:none}.thumb.active{border-color:var(--green)}.thumb img{width:62px;height:62px;object-fit:cover;display:block}.count{text-align:center;color:#687368;font-size:13px}.details{padding:48px 28px 28px}.details h2{margin:0}.details p{color:#657064;line-height:1.6}.specs{border-top:1px solid #e3e8e1;margin:20px 0;padding-top:12px}.specs div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:14px}.specs span:first-child{color:#737d72}.actions{display:flex;gap:10px;flex-wrap:wrap}.actions .btn{flex:1;white-space:nowrap}.note{font-size:12px}.empty{text-align:center;color:#687368}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #9cb18f;outline-offset:2px}@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:750px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.modalgrid{grid-template-columns:1fr}.gallery{padding:15px}.photoarea img{max-height:350px}.details{padding:22px}}@media(max-width:480px){.grid{grid-template-columns:1fr}.top{padding:10px 15px}.brand{font-size:24px}nav{gap:9px}nav a{font-size:12px}.toolbar{display:block}#search{width:100%;max-width:none;margin-bottom:12px}.filter{font-size:13px;padding:9px 12px}.hero{padding:60px 15px}.actions{flex-direction:column}}
+</style></head><body><header><div class="top"><a href="#home" class="brand" id="brand"><img src="thulirr.png" alt="Thulirr"></a><nav><a href="#products">Products</a><a href="#custom">Custom Prints</a><a href="#contact">Contact</a></nav></div></header><div class="hero" id="home"><h1>Ideas, brought to life.</h1><p>Discover thoughtful 3D printed creations, from playful desk accessories to decorative gifts. Crafted with creativity at Thulirr.</p><a class="btn" href="#products">Explore Products</a></div><main><section id="products"><h2 class="title">Shop Our Collection</h2><p class="subtitle">Explore our 23 unique 3D printed designs</p><div class="toolbar"><input id="search" type="search" placeholder="Search products..." aria-label="Search products"><div id="filters" class="filters"></div></div><div id="grid" class="grid"></div><p id="empty" class="empty" hidden>No matching products found.</p></section><section class="custom" id="custom"><h2 class="title">Have a custom idea?</h2><p>Looking for a personalised print or unique design? Send us a WhatsApp message to discuss your requirements.</p><a class="btn" id="customLink" target="_blank" rel="noopener noreferrer">Request on WhatsApp</a></section><section id="contact" style="text-align:center"><h2 class="title">Contact Thulirr</h2><p class="subtitle">Questions about products or custom orders? Get in touch.</p><a class="btn light" id="contactLink">Email Thulirr</a></section></main><footer>© <span id="year"></span> Thulirr. Crafted with creativity.</footer><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="productTitle"><div class="dialog"><button class="close" id="close" aria-label="Close product">×</button><div class="modalgrid"><div class="gallery"><div class="photoarea"><img id="mainImage" alt=""><button class="arrow prev" id="prev" aria-label="Previous image">‹</button><button class="arrow next" id="next" aria-label="Next image">›</button></div><div id="count" class="count" aria-live="polite"></div><div class="thumbs" id="thumbs"></div></div><div class="details"><h2 id="productTitle"></h2><div id="productPrice" class="price"></div><p id="productDesc"></p><div class="specs" id="specs"></div><div class="actions"><a id="waOrder" class="btn" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a><a id="emailOrder" class="btn light">Order by Email</a></div><p class="note">Prices and availability are confirmed by Thulirr when you enquire.</p></div></div></div></div><script>
+const SETTINGS={whatsapp:'916381684012',email:'hello@thulirr.com'};
+const PRODUCTS=[
+  {
+    "id": "TH-001",
+    "name": "Guitar Headphone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A guitar-inspired headphone stand for music lovers and creative workspaces.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/guitar-headphone-stand/guitar-headphone-stand-1.png",
+      "images/guitar-headphone-stand/guitar-headphone-stand-2.png",
+      "images/guitar-headphone-stand/guitar-headphone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-002",
+    "name": "Divine Hanuman Meditation Idol",
+    "category": "Spiritual & Devotional",
+    "price": null,
+    "description": "A meditating Hanuman-inspired decorative idol with black and gold detailing.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black & Gold",
+    "images": [
+      "images/hanuman-meditation/hanuman-meditation-1.png",
+      "images/hanuman-meditation/hanuman-meditation-2.png",
+      "images/hanuman-meditation/hanuman-meditation-3.png"
+    ]
+  },
+  {
+    "id": "TH-003",
+    "name": "Divine Baby Murugan Idol",
+    "category": "Spiritual & Devotional",
+    "price": null,
+    "description": "A baby Murugan-inspired idol seated on a lotus pedestal with golden Vel detailing.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black & Gold",
+    "images": [
+      "images/baby-murugan/baby-murugan-1.png",
+      "images/baby-murugan/baby-murugan-2.png",
+      "images/baby-murugan/baby-murugan-3.png"
+    ]
+  },
+  {
+    "id": "TH-004",
+    "name": "Racing Seat Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A racing-seat-inspired phone stand for gaming desks and workspaces.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black & Red",
+    "images": [
+      "images/racing-seat-phone-stand/racing-seat-phone-stand-1.png",
+      "images/racing-seat-phone-stand/racing-seat-phone-stand-2.png",
+      "images/racing-seat-phone-stand/racing-seat-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-005",
+    "name": "Alien Scorpion Phone Holder",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A sci-fi-inspired phone holder with skeletal claws and a curved tail.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/alien-scorpion-phone-holder/alien-scorpion-phone-holder-1.png",
+      "images/alien-scorpion-phone-holder/alien-scorpion-phone-holder-2.png",
+      "images/alien-scorpion-phone-holder/alien-scorpion-phone-holder-3.png",
+      "images/alien-scorpion-phone-holder/alien-scorpion-phone-holder-4.png",
+      "images/alien-scorpion-phone-holder/alien-scorpion-phone-holder-5.png"
+    ]
+  },
+  {
+    "id": "TH-006",
+    "name": "Elegant Bow Makeup Organizer",
+    "category": "Home Decor",
+    "price": null,
+    "description": "A bow-shaped vanity organizer for makeup brushes and small beauty essentials.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "White",
+    "images": [
+      "images/bow-makeup-organizer/bow-makeup-organizer-1.png",
+      "images/bow-makeup-organizer/bow-makeup-organizer-2.png"
+    ]
+  },
+  {
+    "id": "TH-007",
+    "name": "Butterfly Wing Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A decorative butterfly-wing phone stand in a fresh mint-green finish.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Mint Green",
+    "images": [
+      "images/butterfly-phone-stand/butterfly-phone-stand-1.png",
+      "images/butterfly-phone-stand/butterfly-phone-stand-2.png",
+      "images/butterfly-phone-stand/butterfly-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-008",
+    "name": "Hoodie Desk Organizer",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A miniature hoodie-shaped holder for pens, pencils and paintbrushes.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/hoodie-desk-organizer/hoodie-desk-organizer-1.png",
+      "images/hoodie-desk-organizer/hoodie-desk-organizer-2.png",
+      "images/hoodie-desk-organizer/hoodie-desk-organizer-3.png"
+    ]
+  },
+  {
+    "id": "TH-009",
+    "name": "Stretching Cat Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A playful stretching cat phone stand with a curled tail.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/stretching-cat-phone-stand/stretching-cat-phone-stand-1.png",
+      "images/stretching-cat-phone-stand/stretching-cat-phone-stand-2.png",
+      "images/stretching-cat-phone-stand/stretching-cat-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-010",
+    "name": "Playful Puppy Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A playful puppy phone stand that adds charm to your desk.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/playful-puppy-phone-stand/playful-puppy-phone-stand-1.png",
+      "images/playful-puppy-phone-stand/playful-puppy-phone-stand-2.png"
+    ]
+  },
+  {
+    "id": "TH-011",
+    "name": "MechaBot Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A futuristic mechanical robot phone stand for sci-fi and gaming fans.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/mechabot-phone-stand/mechabot-phone-stand-1.png",
+      "images/mechabot-phone-stand/mechabot-phone-stand-2.png",
+      "images/mechabot-phone-stand/mechabot-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-012",
+    "name": "Love Bow Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A decorative red ribbon-bow phone stand with a heart-shaped centre.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Bright Red",
+    "images": [
+      "images/love-bow-phone-stand/love-bow-phone-stand-1.png",
+      "images/love-bow-phone-stand/love-bow-phone-stand-2.png",
+      "images/love-bow-phone-stand/love-bow-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-013",
+    "name": "Mini Folding Chair Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A miniature folding-chair-inspired smartphone stand.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black",
+    "images": [
+      "images/folding-chair-phone-stand/folding-chair-phone-stand-1.png",
+      "images/folding-chair-phone-stand/folding-chair-phone-stand-2.png",
+      "images/folding-chair-phone-stand/folding-chair-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-014",
+    "name": "Football Phone Holder",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A classic football-inspired holder for sports fans.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black & White",
+    "images": [
+      "images/football-phone-holder/football-phone-holder-1.png",
+      "images/football-phone-holder/football-phone-holder-2.png",
+      "images/football-phone-holder/football-phone-holder-3.png"
+    ]
+  },
+  {
+    "id": "TH-015",
+    "name": "Pink High Heel Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A pink high-heel sandal-inspired phone stand for vanity and desk setups.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Pink",
+    "images": [
+      "images/pink-high-heel-phone-stand/pink-high-heel-phone-stand-1.png",
+      "images/pink-high-heel-phone-stand/pink-high-heel-phone-stand-2.png"
+    ]
+  },
+  {
+    "id": "TH-016",
+    "name": "Royal Rose Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "An ornate rose-and-scrollwork phone stand in black and gold.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black & Gold",
+    "images": [
+      "images/royal-rose-phone-stand/royal-rose-phone-stand-1.png",
+      "images/royal-rose-phone-stand/royal-rose-phone-stand-2.png",
+      "images/royal-rose-phone-stand/royal-rose-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-017",
+    "name": "Enchanted Tree Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A sculptural phone stand inspired by twisting tree branches and roots.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Wood Brown",
+    "images": [
+      "images/enchanted-tree-phone-stand/enchanted-tree-phone-stand-1.png",
+      "images/enchanted-tree-phone-stand/enchanted-tree-phone-stand-2.png",
+      "images/enchanted-tree-phone-stand/enchanted-tree-phone-stand-3.png"
+    ]
+  },
+  {
+    "id": "TH-018",
+    "name": "Royal Floral Skull Organizer",
+    "category": "Home Decor",
+    "price": null,
+    "description": "A decorative floral skull organizer for brushes and desk accessories.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black & Gold",
+    "images": [
+      "images/royal-floral-skull-organizer/royal-floral-skull-organizer-1.png",
+      "images/royal-floral-skull-organizer/royal-floral-skull-organizer-2.png",
+      "images/royal-floral-skull-organizer/royal-floral-skull-organizer-3.png"
+    ]
+  },
+  {
+    "id": "TH-019",
+    "name": "Devil's Heel Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A bold red stiletto-inspired phone stand with a trident-shaped heel.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Bright Red",
+    "images": [
+      "images/devils-heel-phone-stand/devils-heel-phone-stand-1.png",
+      "images/devils-heel-phone-stand/devils-heel-phone-stand-2.png",
+      "images/devils-heel-phone-stand/devils-heel-phone-stand-3.png",
+      "images/devils-heel-phone-stand/devils-heel-phone-stand-4.png"
+    ]
+  },
+  {
+    "id": "TH-020",
+    "name": "Shadow Ninja Pen Holder",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "An action-inspired kneeling ninja designed to display a pen.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Black with Skin-Tone Details",
+    "images": [
+      "images/shadow-ninja-pen-holder/shadow-ninja-pen-holder-1.png",
+      "images/shadow-ninja-pen-holder/shadow-ninja-pen-holder-2.png",
+      "images/shadow-ninja-pen-holder/shadow-ninja-pen-holder-3.png"
+    ]
+  },
+  {
+    "id": "TH-021",
+    "name": "Abstract Eyeglass Holder",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A minimalist sculptural holder for spectacles and sunglasses.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "Matte Black",
+    "images": [
+      "images/abstract-eyeglass-holder/abstract-eyeglass-holder-1.png",
+      "images/abstract-eyeglass-holder/abstract-eyeglass-holder-2.png"
+    ]
+  },
+  {
+    "id": "TH-022",
+    "name": "Angel Wings Phone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "An elegant angel-wing phone stand with detailed feather sculpting.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "White",
+    "images": [
+      "images/angel-wings-phone-stand/angel-wings-phone-stand-1.png",
+      "images/angel-wings-phone-stand/angel-wings-phone-stand-2.png",
+      "images/angel-wings-phone-stand/angel-wings-phone-stand-3.png",
+      "images/angel-wings-phone-stand/angel-wings-phone-stand-4.png"
+    ]
+  },
+  {
+    "id": "TH-023",
+    "name": "Stretching Cat Headphone Stand",
+    "category": "Desk Accessories",
+    "price": null,
+    "description": "A stretching cat headphone stand with a tall curved tail.",
+    "material": "3D Printed",
+    "size": "To be confirmed",
+    "colors": "White",
+    "images": [
+      "images/stretching-cat-headphone-stand/stretching-cat-headphone-stand-1.png",
+      "images/stretching-cat-headphone-stand/stretching-cat-headphone-stand-2.png",
+      "images/stretching-cat-headphone-stand/stretching-cat-headphone-stand-3.png"
+    ]
+  }
+];
+const $=id=>document.getElementById(id);const money=n=>n==null||n===0?'Price on Request':'₹'+Number(n).toLocaleString('en-IN');let category='All',current=null,idx=0,lastFocus=null;const categories=['All',...new Set(PRODUCTS.map(p=>p.category))];
+function renderFilters(){$('filters').replaceChildren();categories.forEach(c=>{const b=document.createElement('button');b.className='filter'+(c===category?' active':'');b.textContent=c;b.setAttribute('aria-pressed',String(c===category));b.onclick=()=>{category=c;renderFilters();renderProducts()};$('filters').append(b)})}
+function renderProducts(){const q=$('search').value.toLowerCase().trim();const list=PRODUCTS.filter(p=>(category==='All'||p.category===category)&&(p.name+' '+p.description+' '+p.category).toLowerCase().includes(q));$('grid').replaceChildren();$('empty').hidden=!!list.length;list.forEach(p=>{const card=document.createElement('article');card.className='card';const img=document.createElement('img');img.src=p.images[0];img.alt=p.name;img.loading='lazy';const body=document.createElement('div');body.className='cardbody';const h=document.createElement('h3');h.textContent=p.name;const desc=document.createElement('p');desc.textContent=p.description;const price=document.createElement('div');price.className='price';price.textContent=money(p.price);const b=document.createElement('button');b.className='btn';b.textContent='View Product';b.onclick=()=>openProduct(p);body.append(h,desc,price,b);card.append(img,body);$('grid').append(card)})}
+function showImage(){const p=current;$('mainImage').src=p.images[idx];$('mainImage').alt=p.name+' image '+(idx+1);$('count').textContent=(idx+1)+' / '+p.images.length;$('thumbs').replaceChildren();p.images.forEach((src,i)=>{const b=document.createElement('button');b.className='thumb'+(idx===i?' active':'');b.setAttribute('aria-label','View image '+(i+1));b.setAttribute('aria-pressed',String(idx===i));const im=document.createElement('img');im.src=src;im.alt='';b.append(im);b.onclick=()=>{idx=i;showImage()};$('thumbs').append(b)});$('prev').hidden=$('next').hidden=p.images.length<2}
+function move(n){if(current){idx=(idx+n+current.images.length)%current.images.length;showImage()}}
+function openProduct(p){lastFocus=document.activeElement;current=p;idx=0;$('productTitle').textContent=p.name;$('productPrice').textContent=money(p.price);$('productDesc').textContent=p.description;$('specs').replaceChildren();[['Product ID',p.id],['Category',p.category],['Material',p.material],['Size',p.size],['Colour',p.colors]].forEach(([key,val])=>{const d=document.createElement('div'),a=document.createElement('span'),b=document.createElement('span');a.textContent=key;b.textContent=val;d.append(a,b);$('specs').append(d)});const message=`Hi Thulirr, I would like to enquire about ${p.name} (${p.id}).
+Quantity: 1
+Preferred colour: 
+Please confirm price and availability.`;$('waOrder').href='https://wa.me/'+SETTINGS.whatsapp+'?text='+encodeURIComponent(message);$('emailOrder').href='mailto:'+SETTINGS.email+'?subject='+encodeURIComponent('Thulirr enquiry: '+p.name)+'&body='+encodeURIComponent(message);showImage();$('modal').classList.add('open');document.body.style.overflow='hidden';$('close').focus()}
+function closeModal(){$('modal').classList.remove('open');document.body.style.overflow='';current=null;if(lastFocus&&lastFocus.isConnected)lastFocus.focus()}
+$('search').addEventListener('input',renderProducts);$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('close').onclick=closeModal;$('modal').onclick=e=>{if(e.target===$('modal'))closeModal()};document.addEventListener('keydown',e=>{if(!$('modal').classList.contains('open'))return;if(e.key==='Escape')closeModal();if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1);if(e.key==='Tab'){const items=[...$('modal').querySelectorAll('button:not([hidden]),a[href]')].filter(el=>el.getClientRects().length);if(e.shiftKey&&document.activeElement===items[0]){e.preventDefault();items.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===items.at(-1)){e.preventDefault();items[0].focus()}}});$('customLink').href='https://wa.me/'+SETTINGS.whatsapp+'?text='+encodeURIComponent('Hi Thulirr, I would like to request a quote for a custom 3D print.');$('contactLink').href='mailto:'+SETTINGS.email;$('year').textContent=new Date().getFullYear();renderFilters();renderProducts();
+</script></body></html>
